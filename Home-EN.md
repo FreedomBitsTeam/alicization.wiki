@@ -1,6 +1,6 @@
 # Alicization
 
-Alicization is an open source project, which aims to integrate the 
+Alicization is an open source project which aims to integrate the 
 different resources in one simple form of a virtual assistant.
 
 Some features:
@@ -11,10 +11,10 @@ Some features:
 - Easy-to-learn system
 - Interactive interface
 
-> Our main objective - to simplify access to important school 
-information: schedule substitutions, events announcements.
+> Our aim is to simplify access to important school 
+information, such as changes in the schedule and announcements of events.
 
-More about Alicization project read on our [website][site-url]! 
+Read more about the Alicization project on our [website][site-url]! 
 *(Only RU language)*
 
 ### Version
@@ -55,20 +55,20 @@ $ git clone https://github.com/FreedomBitsTeam/alicization
 
 Next, configure your database and system:
 - Download [SQL-dump][sql-exm] and import it to your DB
-- Add new user and give him all priveleges for `alicization` DB
+- Add a new user and give him all priveleges for `alicization` DB
 - Open general config-file `alicization/etc/config.php`
 - Change the `$DB['host'], $DB['user'], $DB['pswd']` on yours
 - Save all changes and restart server
 
-Ok! Now on `http://localhost/alicization/` available system clone
+Ok! Now system clone is available on `http://localhost/alicization/` 
 
 ### License
 
-> We want to make life better, what the hell license?!   
+> We want to make life better, what the hell is license?!   
 > `-- Mikhail "SnipGhost" Kucherenko, lead programmer`
 
-Feel free to use the project source code, in part
-or completely, in your projects, if you specify links
+Feel free to use the project source code partially
+or completely in your projects if you specify links
 for the project, the source and your products will also
 to spread these principles - open source code, free use 
 of the product, the presence of links the authors of the 
@@ -84,7 +84,7 @@ Use Alicization system for free!
 ###### - Daria Voinova, chief artist, designer
 ###### - Olga Kabitsyna, education project manager
 
-For questions, contact: snipghost@list.ru
+If you have any questions, write a message: snipghost@list.ru
 
 #
 
