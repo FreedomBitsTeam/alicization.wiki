@@ -45,7 +45,7 @@ We recommend [XAMPP] **for Windows**.
 And [LAMP] **for Linux**.
 
 After that install [Git][git-ins] and download project source 
-**or** download [ZIP archive][stable-zip] from GitHub.
+**or** download [ZIP archive][stable-zip] from GitHub.   
 *(The following example of the most recent version)*
 
 ```sh
