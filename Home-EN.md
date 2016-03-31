@@ -68,7 +68,7 @@ Ok! Now system clone is available on `http://localhost/alicization/`
 > `-- Mikhail "SnipGhost" Kucherenko, lead programmer`
 
 Feel free to use the project source code partially
-or completely in your projects, but but don't forget to share the project link. Also, your products have to be spreaded following the same principles: open source code, free use 
+or completely in your projects, but don't forget to share the project link. Also, your products have to be spreaded following the same principles: open source code, free use 
 of the product, the presence of the authors' links and other open source software.
 
 Use Alicization system for free!    
