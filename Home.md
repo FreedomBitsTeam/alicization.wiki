@@ -1,4 +1,4 @@
-# Welcome to the alicization wiki!
+# Welcome to the Alicization wiki!
 
 ### To view the English version, click on the right item menu: [`Home EN`][en]
 ### Для просмотра Русской версии, нажмите в правом меню: [`Home RU`][ru]
