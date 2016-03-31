@@ -100,6 +100,6 @@ For questions, contact: snipghost@list.ru
 [metrika]: <https://metrika.yandex.ru/>
 [jQuery]: <http://jquery.com/>
 [GitHub]: <https://github.com/>
-[git-ins]: <https://git-scm.com/book/ru/v1/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Git>
+[git-ins]: <https://git-scm.com/book/en/v2/Getting-Started-Installing-Git>
 [sql-exm]: <https://vk.com/doc130696039_437390236?hash=dabf12051c8814e901&dl=105d6242f052b0c629>
 [FBT-vk]: <https://vk.com/freedombits>
