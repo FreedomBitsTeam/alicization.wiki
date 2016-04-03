@@ -19,7 +19,7 @@ Read more about the Alicization project on our [website][site-url]!
 
 ### Version
 
-The latest stable version: **0.5.7**
+The latest stable version: **0.5.9**
 
 - Download source code of **stable release** you can [here][stable-url].
 - Download source code of **latest commit** you can [here][latest-url].
@@ -86,9 +86,9 @@ If you have any questions, write a message: snipghost@list.ru
 #
 
 [site-url]: <http://alicization.tk>
-[stable-url]: <https://github.com/FreedomBitsTeam/alicization/tree/c32cb9fa57a3dd3a0477b38779abb9739a875629>
+[stable-url]: <https://github.com/FreedomBitsTeam/alicization>
 [latest-url]: <https://github.com/FreedomBitsTeam/alicization>
-[stable-zip]: <https://github.com/FreedomBitsTeam/alicization/archive/c32cb9fa57a3dd3a0477b38779abb9739a875629.zip>
+[stable-zip]: <https://github.com/FreedomBitsTeam/alicization/archive/master.zip>
 [Apache]: <https://httpd.apache.org/>
 [MySQL]: <https://www.mysql.com/>
 [XAMPP]: <https://www.apachefriends.org/index.html>
@@ -98,5 +98,5 @@ If you have any questions, write a message: snipghost@list.ru
 [jQuery]: <http://jquery.com/>
 [GitHub]: <https://github.com/>
 [git-ins]: <https://git-scm.com/book/en/v2/Getting-Started-Installing-Git>
-[sql-exm]: <https://vk.com/doc130696039_437390236?hash=dabf12051c8814e901&dl=105d6242f052b0c629>
+[sql-exm]: <https://github.com/FreedomBitsTeam/alicization/blob/master/sql/alicization.sql>
 [FBT-vk]: <https://vk.com/freedombits>
