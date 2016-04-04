@@ -19,7 +19,7 @@ Read more about the Alicization project on our [website][site-url]!
 
 ### Version
 
-The latest stable version: **0.6.0**
+The latest stable version: **0.6.1**
 
 - Download source code of **stable release** you can [here][stable-url].
 - Download source code of **latest commit** you can [here][latest-url].
